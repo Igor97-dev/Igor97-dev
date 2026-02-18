@@ -1,16 +1,28 @@
-## Hi there 👋
+# Igor Nascimento
 
-<!--
-**Igor97-dev/Igor97-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Analista de Suporte Júnior | Help Desk | Service Desk
 
-Here are some ideas to get you started:
+Profissional formado em Análise e Desenvolvimento de Sistemas, com foco em suporte técnico, diagnóstico de incidentes e organização de documentação técnica.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Competências Técnicas
+
+- Suporte N1 e atendimento ao usuário
+- Troubleshooting básico de sistemas e redes
+- Linux (terminal, logs e diagnóstico)
+- SQL (consultas e análise de dados)
+- Python (automação)
+- Git e GitHub
+- Manutenção de computadores
+
+---
+
+## 📂 Projetos em Destaque
+
+🔹 Documentação Técnica em Suporte de TI  
+🔹 Automação de Inventário em Python
+
+---
+
+📌 Atualmente aprofundando conhecimentos em redes, sistemas operacionais e boas práticas de suporte técnico.
