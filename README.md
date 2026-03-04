@@ -11,10 +11,12 @@ Profissional formado em Análise e Desenvolvimento de Sistemas, com foco em supo
 - Suporte N1 e atendimento ao usuário
 - Troubleshooting básico de sistemas e redes
 - Linux (terminal, logs e diagnóstico)
-- SQL (consultas e análise de dados)
-- Python (automação)
+- SQL 
+- Python 
 - Git e GitHub
 - Manutenção de computadores
+- Redes
+- ITIL
 
 ---
 
@@ -25,4 +27,4 @@ Profissional formado em Análise e Desenvolvimento de Sistemas, com foco em supo
 
 ---
 
-📌 Atualmente aprofundando conhecimentos em redes, sistemas operacionais e boas práticas de suporte técnico.
+📌 Atualmente aprofundando conhecimentos em Active Directory, sistemas operacionais e boas práticas de suporte técnico.
